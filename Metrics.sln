@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
+# Visual Studio Version 18
 VisualStudioVersion = 16.0.29409.12
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bluewire.Metrics.Json", "Bluewire.Metrics.Json\Bluewire.Metrics.Json.csproj", "{F4F73C66-3001-47EC-B821-4F95C3ACFB00}"
