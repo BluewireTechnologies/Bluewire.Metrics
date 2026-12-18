@@ -1,11 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 16.0.29409.12
+VisualStudioVersion = 18.11.12430.237 d18.11-ltsc
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bluewire.Metrics.Json", "Bluewire.Metrics.Json\Bluewire.Metrics.Json.csproj", "{F4F73C66-3001-47EC-B821-4F95C3ACFB00}"
-EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReshapeMetrics", "ReshapeMetrics\ReshapeMetrics.csproj", "{AD674D3F-8A78-4CD6-AB3C-3E03A08671BA}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bluewire.MetricsAdapter", "Bluewire.MetricsAdapter\Bluewire.MetricsAdapter.csproj", "{5D3BEE3E-DBC2-4112-B7B8-EA5341B760A3}"
 EndProject
@@ -29,10 +27,6 @@ Global
 		{F4F73C66-3001-47EC-B821-4F95C3ACFB00}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F4F73C66-3001-47EC-B821-4F95C3ACFB00}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F4F73C66-3001-47EC-B821-4F95C3ACFB00}.Release|Any CPU.Build.0 = Release|Any CPU
-		{AD674D3F-8A78-4CD6-AB3C-3E03A08671BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{AD674D3F-8A78-4CD6-AB3C-3E03A08671BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{AD674D3F-8A78-4CD6-AB3C-3E03A08671BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{AD674D3F-8A78-4CD6-AB3C-3E03A08671BA}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5D3BEE3E-DBC2-4112-B7B8-EA5341B760A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{5D3BEE3E-DBC2-4112-B7B8-EA5341B760A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5D3BEE3E-DBC2-4112-B7B8-EA5341B760A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
